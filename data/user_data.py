@@ -1,2 +1,2 @@
 EMAIL = "mex6133@yandex.ru"
-PASSWORD = "00000000"
+PASSWORD = "7895123g"
