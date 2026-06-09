@@ -1,0 +1,9 @@
+.idea/
+__pycache__/
+.pytest_cache/
+venv/
+.env
+*.pyc
+.DS_Store
+build/
+target/
