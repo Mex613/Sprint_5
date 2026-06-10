@@ -95,16 +95,27 @@ class Locators:
    
     BUNS_ACTIVE_TAB = (
         By.XPATH,
-        "//div[contains(@class,'tab_tab_type_current__') and .//span[text()='Булки']]"
+        "//div[contains(@class, 'tab_tab_type_current') and .//span[text()='Булки']]"
     )
+
     # Раздел "Соусы"
     SAUCES_SECTION = (
         By.XPATH,
         "//span[text()='Соусы']"
     )
 
+    SAUCES_ACTIVE_TAB = (
+        By.XPATH,
+        "//div[contains(@class, 'tab_tab_type_current') and .//span[text()='Соусы']]"
+    )
+
     # Раздел "Начинки"
     FILLINGS_SECTION = (
         By.XPATH,
         "//span[text()='Начинки']"
+    )
+
+    FILLINGS_ACTIVE_TAB = (
+        By.XPATH,
+        "//div[contains(@class, 'tab_tab_type_current') and .//span[text()='Начинки']]"
     )
